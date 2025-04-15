@@ -1,7 +1,7 @@
 {
     "packages": [
         {
-            "name": "4D Systems",
+            "name": "4duino",
             "maintainer": "4D Systems",
             "websiteURL": "http://www.4dsystems.com.au",
             "email": "engineering@4dsystems.com.au",
@@ -23,7 +23,8 @@
                     },
                     "boards": [
                         {
-                            "name": "4Duino - 2.4"
+                            "name": "4duino",
+                            "description": "4Duino - 2.4"
                         }
                     ],
                     "toolsDependencies": [
@@ -53,7 +54,8 @@
                     },
                     "boards": [
                         {
-                            "name": "4Duino - 2.4"
+                            "name": "4duino",
+                            "description": "4Duino - 2.4"
                         }
                     ],
                     "toolsDependencies": []
@@ -72,7 +74,8 @@
                     },
                     "boards": [
                         {
-                            "name": "4Duino - 2.4"
+                            "name": "4duino",
+                            "description": "4Duino - 2.4"
                         }
                     ],
                     "toolsDependencies": []
@@ -91,7 +94,8 @@
                     },
                     "boards": [
                         {
-                            "name": "4Duino - 2.4"
+                            "name": "4duino",
+                            "description": "4Duino - 2.4"
                         }
                     ],
                     "toolsDependencies": []
