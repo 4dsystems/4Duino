@@ -105,7 +105,7 @@
                     "architecture": "avr",
                     "version": "1.8.8",
                     "category": "4D Systems",
-                    "url": "https://github.com/4dsystems/4Duino/raw/fqbn-fix/4dsystems-1.8.8.tar.bz2",
+                    "url": "https://github.com/4dsystems/4Duino/raw/release-1.8.8/4dsystems-1.8.8.tar.bz2",
                     "archiveFileName": "4dsystems-1.8.8.tar.bz2",
                     "checksum": "SHA-256:23a7ad8b73b5f443ac6418be9757ecdf4df072dd83b7103fd461604d7eec1070",
                     "size": "129272",
