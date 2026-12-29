@@ -99,6 +99,26 @@
                         }
                     ],
                     "toolsDependencies": []
+                },
+				{
+                    "name": "4D Systems AVR Boards",
+                    "architecture": "avr",
+                    "version": "1.8.2",
+                    "category": "4D Systems",
+                    "url": "https://github.com/4dsystems/4Duino/raw/fqbn-fix/4dsystems-1.8.2.tar.bz2",
+                    "archiveFileName": "4dsystems-1.8.2.tar.bz2",
+                    "checksum": "SHA-256:55d30ba7592c0f0ab8603e91627dc98767d06ef0d53f08f25256cb0d497bcc26",
+                    "size": "132840",
+                    "help": {
+                        "online": "http://forum.4dsystems.com.au"
+                    },
+                    "boards": [
+                        {
+                            "name": "4duino",
+                            "description": "4Duino - 2.4"
+                        }
+                    ],
+                    "toolsDependencies": []
                 }
             ],
             "tools": []
